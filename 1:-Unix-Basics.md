@@ -41,6 +41,22 @@ Type in `cd testDirectory` and press enter. Then type `pwd` and press enter. You
 `cd ..` : go up one directory  
 Type in `cd ..` and press enter. Then enter `pwd`. You should be back in `/tc2015/[yourUsername]`. 
 
+`touch [filename]` : create a file  
+Type `touch simpleFile.txt` and press enter. Enter `ls`. You should see the file you just created.
+
+`nano [filename]` : open a basic text editor  
+Type `nano simpleFile.txt` and press enter. Type something random that is several lines long, press `Ctrl+X` to exit (say "Yes" when asked if you want to save the changes).
+
+`cat [filename]` : print out the contents of a file  
+`head -[number] [filename]` : print out the first [number] lines of a file  
+`tail -[number] [filename]` : print out the last [number] lines of a file
+
+**Handy shortcuts**
+`.` : refers to the present directory  
+`..` : refers to directory one level up  
+`~` : refers to your home directory - in this case, `/tc2015/[yourUsername]`  
+Tab : used to autocomplete file paths or names
+
 **A note on relative vs. absolute paths**  
 
 The full or "absolute" path of testDirectory was `/tc2015/[yourUsername]/testDirectory`. However, when your working directory was `/tc2015/[yourUsername]` and you said `cd testDirectory`, the shell knew you were referring to `/tc2015/[yourUsername]/testDirectory`. In this case, `testDirectory` is a *relative path* - that is, it was specified in relation to your present directory of `/tc2015/[yourUsername]`. If you had instead been in `/tc2015/` and had said `cd testDirectory`, you would have gotten a "directory not found" error.
@@ -54,8 +70,6 @@ In case it isn't clear, you can always specify absolute paths to commands like `
 `dir [directory]`: list the contents of a directory with additional information      
 `cd -` : change to your last directory        
 `pushd [targetDirectory]` : change directory, and use popd later to return to directory you were previously on  
-`touch [filename]` : create a file  
-`nano [filename]` : open a basic text editor  
 `cp [originalFileName] [newFileName]` : copy files. The `-r` flag will specify a recursive copy for copying directories, and `-v` will provide more verbose information about the copy.
 
 Ctlr+R - reverse history search
@@ -66,9 +80,8 @@ On windows, use Winscp https://winscp.net/eng/download.php
 On a unix machine, open up a terminal and enter `scp [username]@[server].stanford.edu:/absolute/path/to/file .`
 The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use `scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .` for a recursive copy.
 
-
-
 ###More resources:  
+I highly recommend going through the basic tutorial linked to at the top. It's what I (avanti) used to get started. http://www.ee.surrey.ac.uk/Teaching/Unix/  
 Another resource geared towards bioinformatics: http://manuals.bioinformatics.ucr.edu/home/linux‐basics
 Reference for commonly useful commands: https://sites.google.com/site/anshulkundaje/inotes/programming/shell-scripts
 Learning shell programming: http://www.learnshell.org/
