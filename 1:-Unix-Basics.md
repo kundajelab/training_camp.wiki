@@ -47,7 +47,7 @@ Type `touch simpleFile.txt` and press enter. Enter `ls`. You should see the file
 `nano [filename]` : open a basic text editor  
 Type `nano simpleFile.txt` and press enter. Type something random that is several lines long, press `Ctrl+X` to exit (say "Yes" when asked if you want to save the changes).
 
-`cp [originalFileName] [newFileName]` : copy files.
+`cp [originalFileName] [newFileName]` : copy files.  
 Enter `cp simpleFile.txt testDirectory/newSimpleFileName.txt`. This will copy the contents of simpleFile.txt to a new file in testDirectory named newSimpleFileName.txt. If you had just specified `cp simpleFile.txt testDirectory`, then the new file would have been given the same name as the original file.  
 If you want to copy directories, you need the `-r` flag (`-r` stands for "recursive"). To make a copy of testDirectory named newTestDirectory, use `cp -r testDirectory newTestDirectory`. The `-v` flag will provide more verbose information about the copy.  
 
@@ -67,19 +67,15 @@ In case it isn't clear, you can always specify absolute paths to commands like `
 
 On windows, use Winscp https://winscp.net/eng/download.php  
 
-On a unix machine, to copy a file from the server to your computer, open up a terminal and enter
-
-    scp [username]@[server].stanford.edu:/absolute/path/to/file .
-
-The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use
-
-    scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .
-
+On a unix machine, to copy a file from the server to your computer, open up a terminal and enter  
+`scp [username]@[server].stanford.edu:/absolute/path/to/file .`  
+The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use  
+`scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .`  
 for a recursive copy.  
 
-To copy a file from your computer to the server, use:
+To copy a file from your computer to the server, use:  
+scp -r path/to/file/on/your/computer [username]@[server].stanford.edu:/absolute/path/of/file/on/server  
 
-    scp -r path/to/file/on/your/computer [username]@[server].stanford.edu:/absolute/path/of/file/on/server
 
 **Other commands**  
 
@@ -93,6 +89,10 @@ To copy a file from your computer to the server, use:
 `tail -[number] [filename]` : print out the last [number] lines of a file
 
 Ctlr+R - reverse history search
+
+**Environment variables**
+
+Environment variables are like settings that pertain to your particular login session. A lot of environment variables will be set for you because your shell will automatically run a file like `~/.bash_profile` (or `~/.profile` or `~/.bashrc` depending on the operating system) whenever you log in (remember `~` is a shortcut for your home directory). Several bioinformatics software packages will require you to set certain environment variables when you install them. To see the value of an environment variable, use `echo $VARIABLE_NAME`. For example, `echo $PATH` will show you the value of the `PATH` environment variable (`PATH` tells the shell where to look when searching for the software corresponding to a particular command). Environment variables will come up more in subsequent parts of this tutorial.
 
 ###More resources:  
 I highly recommend going through the basic tutorial linked to at the top. It's what I (avanti) used to get started. http://www.ee.surrey.ac.uk/Teaching/Unix/  
