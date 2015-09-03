@@ -80,19 +80,23 @@ When many users are trying to do data processing on a server and there are limit
 By default, jobs have a memory limit of 3.7GB (per slot; parallel processing jobs may use multiple slots) and jobs in the standard queue have a runtime limit of 6 hours (wallclock, not CPU time).
 
 In order to run jobs, you have to put the commands in what is called a "shell script". Create a shell script called myFirstShellScript.sh with the following contents:
+
 	#!/bin/sh
 	#this line is a comment; it is ignored during execution
 	#you can put any commands that you would normally type into the command line in here.
 	#for example, this shell script just creates a directory
 	touch thisFileCreatedFromShellScript.txt
+
 The `#!/bin/sh` at the beginning tells the operating system what software to use to interpret the script (in this case, it uses the program located at /bin/sh). Don't worry if you don't understand; just make sure your scripts begin with it.
 
 Once you have created the script, make it executable with `chmod a+x myFirstShellScript.sh`. Then, run it with `./myFirstShellScript`. Enter `ls`. You should find that "thisFileCreatedFromShellScript.txt" was created.
 
 Shell scripts can also accept arguments (a fancy word for extra commands/options that you pass to the shell script). $1 $2 $3 ... refer to the first, second, third etc. arguments passed into the shell script. Create another shell script called myFirstShellScriptWithArguments.sh with the following contents:
+
 	#!/bin/sh
 	touch $1
 	mkdir $2
+
 Once again, make it executable using `chmod a+x myFirstShellScriptWithArguments.sh`. Now run `./myFirstShellScriptWithArguments.sh customFileName.txt customDirectoryName`. Enter `ls`. You should find that the file "customFileName.txt" and the directory "customDirectoryName" were created.
 
 This was just an example, but hopefully you can see the potential power of using scripts like these to launch complicated bioinformatics processing jobs.
@@ -103,8 +107,8 @@ Once you have a shell script that contains the commands, you can submit it to th
 `-wd [dir]`  : Set working directory for this job (don't use this if you've specified `-cwd`)  
 `-w e` : verify options and abort if there is an error  
 `-N [jobname]` : name of the job  
-`-m ea` : send an email when the job ends or aborts
-`-M emailAddress@stanford.edu` : whom to email
+`-m ea` : send an email when the job ends or aborts  
+`-M emailAddress@stanford.edu` : whom to email  
 `-o [output_logfile]`: specifies the file to write the output that would (in the absence of qsub) would be printed to the screen (technically "stdout" or "standard output")  
 `-e [error_logfile]`: specifies the file to write error messages to (in the absence of qsub, these would also be printed to the screen; technically "stderr" or "standard error")  
 `-q [queue]` : set the queue (we won't use this one but it may be useful on scg3)  
@@ -114,9 +118,10 @@ Once you have a shell script that contains the commands, you can submit it to th
 `-b y` : allow direct command or binary file instead of a text script  
 
 An template qsub command might look something like this:  
-qsub -V -w e  -q training-camp -A training-camp -N [job_name] -l h_vmem=[memory] -l h_rt=[time] -pe shm [n_processors] -o [outputlogfile] -e [errorlogfile] [pathtoScript] [arg1] [arg2]
+`qsub -V -w e  -q training-camp -A training-camp -N [job_name] -l h_vmem=[memory] -l h_rt=[time] -pe shm [n_processors] -o [outputlogfile] -e [errorlogfile] [pathtoScript] [arg1] [arg2]`
 
 You can also set some commonly used flags in the shell script itself. Here is a template shell script:
+
 	#!/bin/sh
 	#$ -V
 	#$ -N jobname
