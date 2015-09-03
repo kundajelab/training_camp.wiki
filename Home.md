@@ -7,7 +7,8 @@ Highly simplified overview of unix command formats: nameOfProgram [-options -and
 
 First, you should log into a unix machine so you all have a unix shell to work with.  
 Type in:  
-ssh [yourSUNETid]@cardinal.stanford.edu (for example: ssh avanti@cardinal.stanford.edu)  
+ssh [yourSUNETid]@cardinal.stanford.edu  
+for example: ssh avanti@cardinal.stanford.edu  
 cardinal.stanford.edu is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
 
 pwd : present working directory  
