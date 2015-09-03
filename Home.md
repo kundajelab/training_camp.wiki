@@ -19,6 +19,8 @@ Windows users: download putty (http://the.earth.li/~sgtatham/putty/latest/x86/pu
 
 cardinal.stanford.edu is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
 
+If you are logging in from off-campus, you will need to run Stanford's VPN client on your computer to access scg3.  For more information regarding Stanford's VPN, go to vpn.stanford.edu and follow the instructions there.
+
 **Unix commands**
 
 `pwd` : present working directory  
