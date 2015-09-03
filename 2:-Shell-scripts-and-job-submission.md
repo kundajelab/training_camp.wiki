@@ -81,8 +81,11 @@ If you want a job to keep running on a qlogin shell even after you close your co
 You will probably end up using scg3 at some point. Here are things to keep in mind when you do.
 
 *Temporary files*  
+
 On SCG3, the local nodes often do not have a large amount of temporary space. So you should make sure your code is using a temporary directory with sufficient disk space. SCG3 has 100TB of scratch space at `/srv/gsfs0/scratch` that you can use for temporary files.  
+
 You can usually set the TMP environment variable in your `~/.bashrc` or in your job submission script. (The `~/.bashrc` file is a file with shell commands that are executed on login. Sometimes depending on the operating system of the server, the relevant file may be `~/.profile` or `~/.bash_profile` or something like that. If you find that the settings in your `~/.bashrc` are not automatically applied on login, you can do `source ~/.bashrc` to apply them).  
+
 Create a directory for yourself in scratch using:  
 `mkdir /srv/gsfs0/scratch/<yourusername>`  
 Set $TMP to point to this directory using:  
