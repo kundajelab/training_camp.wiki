@@ -57,7 +57,7 @@ If you want to copy directories, you need the `-r` flag (`-r` stands for "recurs
 `~` : refers to your home directory - in this case, `/tc2015/[yourUsername]`  
 Tab : used to autocomplete file paths or names  
 `Ctrl+a` : go to the beginning of the command line  
-`Ctrl+e` : go to the end of the command line (tots obvi amirite?)  
+`Ctrl+e` : go to the end of the command line (totes obvi amirite?)  
 
 **A note on relative vs. absolute paths**  
 
