@@ -46,7 +46,7 @@ The full or "absolute" path of testDirectory was `/tc2015/[yourUsername]/testDir
 
 In case it isn't clear, you can always specify absolute paths to commands like `cd` and `ls`. Absolute paths all begin with a '/' since they must be specified relative to the root. Try `ls /tc2015` to see the list of all your colleagues' user directories!
 
-Other commands:  
+**Other commands**
 `mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, `mkdir -p dir/subdir/subsubdir` will create the directories dir, dir/subdir and dir/subdir/subsubdir      
 `ls [directory]` : list the contents of a directory   
 `dir [directory]`: list the contents of a directory with additional information      
@@ -56,12 +56,14 @@ Other commands:
 `nano [filename]` : open a basic text editor  
 `cp [originalFileName] [newFileName]` : copy files. The `-r` flag will specify a recursive copy for copying directories, and `-v` will provide more verbose information about the copy.
 
-To copy files from a server onto your computer:  
+Ctlr+R - reverse history search
+
+**Copy files from a server onto your computer**
 On windows, use Winscp https://winscp.net/eng/download.php  
 On a unix machine, open up a terminal and enter `scp [username]@[server].stanford.edu:/absolute/path/to/file .`
 The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use `scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .` for a recursive copy.
 
-Ctlr+R - reverse history search
+
 
 ###More resources:  
 Another resource geared towards bioinformatics: http://manuals.bioinformatics.ucr.edu/home/linux‐basics
