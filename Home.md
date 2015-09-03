@@ -10,7 +10,7 @@ Highly simplified overview of unix command formats: nameOfProgram [-options -and
 First, you should log into a unix machine so you all have a unix shell to work with.  
 
 Mac/Unix users: open up Terminal, then type in:  
-`ssh [yourSUNETid]@cardinal.stanford.edu` 
+`ssh [yourSUNETid]@cardinal.stanford.edu`  
 for example: `ssh avanti@cardinal.stanford.edu`  
 You will be prompted for your SUNet password.
 Tip: you can also use `ssh [yourSUNETid]@cardinal.stanford.edu -o ServerAliveInterval=60`. The ServerAliveInterval piece will prevent a logout due to inactivity.
