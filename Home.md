@@ -79,4 +79,17 @@ When many users are trying to do data processing on a server and there are limit
 
 By default, jobs have a memory limit of 3.7GB (per slot; parallel processing jobs may use multiple slots) and jobs in the standard queue have a runtime limit of 6 hours (wallclock, not CPU time).
 
-
+In order to run jobs, you have to put the commands in what is called a "shell script". The contents of a shell script look something like this:
+	#!/bin/sh
+	[commands to be executed go here]
+The commands to be executed The `#!/bin/sh` at the beginning tells the operating system what software to use to run the shell.
+Jobs are submitted to the SGE using the `qsub` command. The general format looks something like this: `qsub [-flags -flags -flags] pathToShellScript.sh.
+	#!/bin/sh
+	#$ -V
+	#$ -N hello
+	#$ -m ea
+	#$ -M avanti@stanford.edu
+	#$ -cwd
+	#$ -o /Users/avantishrikumar/Research/av_scripts/logoViz/hello.stdout
+	#$ -e /Users/avantishrikumar/Research/av_scripts/logoViz/hello.stderr
+	[your job commands go here]
