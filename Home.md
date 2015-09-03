@@ -7,20 +7,22 @@ We'll start by going through some basic unix commands. "Unix" is a term for a fa
 
 First, you should log into a unix machine so you all have a unix shell to work with. (The "shell" is just a word for the software that interprets your text-based commands; when you log in to the server, you will automatically start interacting with the machine through what is called the bash shell).
 
-Mac/Unix users: open up Terminal, then type in:  
+Mac/Unix users:  
+open up Terminal, then type in:  
 `ssh [yourSUNETid]@wotan.stanford.edu`  
 for example: `ssh avanti@wotan.stanford.edu`  
 You will be prompted for your SUNet password.
 `ssh` stands for "secure shell". Essentially, you are starting a shell that connects to the server whose address is given by wotan.stanford.edu.
 Tip: you can also use `ssh [yourSUNETid]@wotan.stanford.edu -o ServerAliveInterval=60`. The ServerAliveInterval piece will prevent a logout due to inactivity.
 
-Windows users: download putty (http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.63-installer.exe), and type in wotan.stanford.edu as the machine you want to log into. You will be prompted for your SUNet password. None of the TAs have windows machines so we unfortunately can't flesh this part out in more detail, but summon us if you get stuck.
+Windows users:  
+Download putty (http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.63-installer.exe), and type in wotan.stanford.edu as the machine you want to log into. You will be prompted for your SUNet password. None of the TAs have windows machines so we unfortunately can't flesh this part out in more detail, but summon us if you get stuck.
 
 `wotan.stanford.edu` is a server that is administered by the kundaje lab (a server is just a machine that "serves" users who log into it in order to run commands). Note that most labs do their work on the `scg3.stanford.edu` server, which is a shared computing cluster. After this training camp, DO NOT keep using wotan! Talk to your PI about which server your lab uses. However, the key elements are the same regardless of whether you are on scg3 or wotan.
 
 If you are logging in from off-campus, you will need to run Stanford's VPN client on your computer to access scg3.  For more information regarding Stanford's VPN, go to vpn.stanford.edu and follow the instructions there.
 
-**Unix commands**
+**Unix commands**  
 Here is a basic tutorial that you can use for a reference (http://www.ee.surrey.ac.uk/Teaching/Unix/). We will also walk through a few commands now.
 
 Highly simplified overview of unix command formats: nameOfProgram [-options -and -flags] [input1 input2 ... etc].
@@ -34,10 +36,10 @@ Type in `mkdir testDirectory` and press enter. This creates the directory "testD
 `ls`  
 This lists the contents of the directory you are in. Type `ls` and press enter. You should see the directory you just created.
   
-`cd [directoryName]` : change directory to directoryName.
+`cd [directoryName]` : change directory to directoryName.  
 Type in `cd testDirectory` and press enter. Then type `pwd` and press enter. You should find that you have changed your present working directory to `/tc2015/[yourUsername]/testDirectory`.
 
-`cd ..` : go up one directory
+`cd ..` : go up one directory  
 Type in `cd ..` and press enter. Then enter `pwd`. You should be back in `/tc2015/[yourUsername]`. 
 
 *A note on relative vs. absolute paths*  
@@ -45,7 +47,7 @@ The full or "absolute" path of testDirectory was `/tc2015/[yourUsername]/testDir
 
 In case it isn't clear, you can always specify absolute paths to commands like `cd` and `ls`. Absolute paths all begin with a '/' since they must be specified relative to the root. Try `ls /tc2015` to see the list of all your colleagues' user directories!
 
-Other commands:
+Other commands:  
 `mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, `mkdir -p dir/subdir/subsubdir` will create the directories dir, dir/subdir and dir/subdir/subsubdir      
 `ls [directory]` : list the contents of a directory   
 `dir [directory]`: list the contents of a directory with additional information      
@@ -55,7 +57,7 @@ Other commands:
 `nano [filename]` : open a basic text editor  
 `cp [originalFileName] [newFileName]` : copy files. The `-r` flag will specify a recursive copy for copying directories, and `-v` will provide more verbose information about the copy.
 
-To copy files from a server onto your computer:
+To copy files from a server onto your computer:  
 On windows, use Winscp https://winscp.net/eng/download.php  
 On a unix machine, open up a terminal and enter `scp [username]@[server].stanford.edu:/absolute/path/to/file .`
 The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use `scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .` for a recursive copy.
