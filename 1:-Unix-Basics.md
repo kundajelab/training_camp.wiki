@@ -47,11 +47,11 @@ Type `touch simpleFile.txt` and press enter. Enter `ls`. You should see the file
 `nano [filename]` : open a basic text editor  
 Type `nano simpleFile.txt` and press enter. Type something random that is several lines long, press `Ctrl+X` to exit (say "Yes" when asked if you want to save the changes).
 
-`cat [filename]` : print out the contents of a file  
-`head -[number] [filename]` : print out the first [number] lines of a file  
-`tail -[number] [filename]` : print out the last [number] lines of a file
+`cp [originalFileName] [newFileName]` : copy files.
+Enter `cp simpleFile.txt testDirectory/newSimpleFileName.txt`. This will copy the contents of simpleFile.txt to a new file in testDirectory named newSimpleFileName.txt. If you had just specified `cp simpleFile.txt testDirectory`, then the new file would have been given the same name as the original file.  
+If you want to copy directories, you need the `-r` flag (`-r` stands for "recursive"). To make a copy of testDirectory named newTestDirectory, use `cp -r testDirectory newTestDirectory`. The `-v` flag will provide more verbose information about the copy.  
 
-**Handy shortcuts**
+**Handy shortcuts**  
 `.` : refers to the present directory  
 `..` : refers to directory one level up  
 `~` : refers to your home directory - in this case, `/tc2015/[yourUsername]`  
@@ -63,6 +63,24 @@ The full or "absolute" path of testDirectory was `/tc2015/[yourUsername]/testDir
 
 In case it isn't clear, you can always specify absolute paths to commands like `cd` and `ls`. Absolute paths all begin with a '/' since they must be specified relative to the root. Try `ls /tc2015` to see the list of all your colleagues' user directories!
 
+**Copy files to/from a server and your computer**  
+
+On windows, use Winscp https://winscp.net/eng/download.php  
+
+On a unix machine, to copy a file from the server to your computer, open up a terminal and enter
+
+    scp [username]@[server].stanford.edu:/absolute/path/to/file .
+
+The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use
+
+    scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .
+
+for a recursive copy.  
+
+To copy a file from your computer to the server, use:
+
+    scp -r path/to/file/on/your/computer [username]@[server].stanford.edu:/absolute/path/of/file/on/server
+
 **Other commands**  
 
 `mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, `mkdir -p dir/subdir/subsubdir` will create the directories dir, dir/subdir and dir/subdir/subsubdir      
@@ -70,15 +88,11 @@ In case it isn't clear, you can always specify absolute paths to commands like `
 `dir [directory]`: list the contents of a directory with additional information      
 `cd -` : change to your last directory        
 `pushd [targetDirectory]` : change directory, and use popd later to return to directory you were previously on  
-`cp [originalFileName] [newFileName]` : copy files. The `-r` flag will specify a recursive copy for copying directories, and `-v` will provide more verbose information about the copy.
+`cat [filename]` : print out the contents of a file  
+`head -[number] [filename]` : print out the first [number] lines of a file  
+`tail -[number] [filename]` : print out the last [number] lines of a file
 
 Ctlr+R - reverse history search
-
-**Copy files from a server onto your computer**  
-
-On windows, use Winscp https://winscp.net/eng/download.php  
-On a unix machine, open up a terminal and enter `scp [username]@[server].stanford.edu:/absolute/path/to/file .`
-The `.` at the end is a shortcut to specify your present directory on your computer. Note that if you want to copy a directory, you must use `scp -r [username]@[server].stanford.edu:/absolute/path/to/directory .` for a recursive copy.
 
 ###More resources:  
 I highly recommend going through the basic tutorial linked to at the top. It's what I (avanti) used to get started. http://www.ee.surrey.ac.uk/Teaching/Unix/  
