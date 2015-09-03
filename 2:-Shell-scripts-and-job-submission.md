@@ -80,7 +80,7 @@ If you want a job to keep running on a qlogin shell even after you close your co
 
 You will probably end up using scg3 at some point. Here are things to keep in mind when you do.
 
-*Temporary files*  
+**Temporary files** 
 
 On SCG3, the local nodes often do not have a large amount of temporary space. So you should make sure your code is using a temporary directory with sufficient disk space. SCG3 has 100TB of scratch space at `/srv/gsfs0/scratch` that you can use for temporary files.  
 
@@ -91,7 +91,7 @@ Create a directory for yourself in scratch using:
 Set $TMP to point to this directory using:  
 `export TMP=/srv/gsfs0/scratch/<yourusername>`
 
-*Job queues*  
+**Job queues**
 
 There are a number of job scheduling queues, each configured with different resource restrictions. In many cases the job scheduler will automatically select the appropriate queue based on the resources required by your job, but you can also specifically request a queue using qsub's "-q" option.
 
