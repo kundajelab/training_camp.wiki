@@ -41,7 +41,8 @@ Type in `cd testDirectory` and press enter. Then type `pwd` and press enter. You
 `cd ..` : go up one directory  
 Type in `cd ..` and press enter. Then enter `pwd`. You should be back in `/tc2015/[yourUsername]`. 
 
-*A note on relative vs. absolute paths*  
+**A note on relative vs. absolute paths**  
+
 The full or "absolute" path of testDirectory was `/tc2015/[yourUsername]/testDirectory`. However, when your working directory was `/tc2015/[yourUsername]` and you said `cd testDirectory`, the shell knew you were referring to `/tc2015/[yourUsername]/testDirectory`. In this case, `testDirectory` is a *relative path* - that is, it was specified in relation to your present directory of `/tc2015/[yourUsername]`. If you had instead been in `/tc2015/` and had said `cd testDirectory`, you would have gotten a "directory not found" error.
 
 In case it isn't clear, you can always specify absolute paths to commands like `cd` and `ls`. Absolute paths all begin with a '/' since they must be specified relative to the root. Try `ls /tc2015` to see the list of all your colleagues' user directories!
