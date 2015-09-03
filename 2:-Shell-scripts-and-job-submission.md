@@ -90,3 +90,17 @@ Create a directory for yourself in scratch using:
 `mkdir /srv/gsfs0/scratch/<yourusername>`  
 Set $TMP to point to this directory using:  
 `export TMP=/srv/gsfs0/scratch/<yourusername>`
+
+*Job queues*  
+
+There are a number of job scheduling queues, each configured with different resource restrictions. In many cases the job scheduler will automatically select the appropriate queue based on the resources required by your job, but you can also specifically request a queue using qsub's "-q" option.
+
+- The test.q queue has a runtime limit of one hour and you can only run one job at a time. However, there is a dedicated node for these jobs, so generally they will be dispatched quickly.
+- The standard queue has a runtime limit of six hours.
+- The extended queue has a runtime limit of seven days. Jobs in the extended queue may have to wait longer to be scheduled.
+- The large queue is a special queue for large-memory jobs (see Large-Memory Jobs).
+- The seq_pipeline queue is a special queue for jobs related to the Center's sequencing pipeline.
+
+You can force a job to run on a particular node by:  
+Specifying both a queue name and a node name: `qsub -q standard@scg1-2-10 myscript`  
+Specifying a node name via the `-l hostname=` option: `qsub -l hostname=scg1-2-10 myscript`
