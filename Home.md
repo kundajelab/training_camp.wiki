@@ -15,9 +15,10 @@ cardinal.stanford.edu is one of stanford's general-purpose machines and you shou
 
 **Unix commands**
 
-pwd : present working directory  
-mkdir [directoryName] : make directory  
-(If you want to create all directories in the path of [directoryName], e.g. desiredDirectory/subdirectoryWithinDesiredDirectory, use mkdir -p [desiredDirectory/subdirectoryWithinDesiredDirectory])
+`pwd` : present working directory  
+`mkdir [directoryName]` : make directory  
+`mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, 'mkdir -p dir/subdir/subsubdir' will create the directories dir, dir/subdir and dir/subdir/subsubdir
+
 ls [directory] : list the contents of a directory  
 cd [targetDirectory] : change directories  
 cd - : change to your last directory  
@@ -33,4 +34,3 @@ Another resource geared towards bioinformatics: http://manuals.bioinformatics.uc
 Reference for commonly useful commands: https://sites.google.com/site/anshulkundaje/inotes/programming/shell-scripts
 Learning shell programming: http://www.learnshell.org/
 Debugging shell scripts: http://www.shellcheck.net/
-
