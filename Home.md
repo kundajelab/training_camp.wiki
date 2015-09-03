@@ -8,9 +8,15 @@ Highly simplified overview of unix command formats: nameOfProgram [-options -and
 **Logging into the cluster**
 
 First, you should log into a unix machine so you all have a unix shell to work with.  
-Type in:  
-ssh [yourSUNETid]@cardinal.stanford.edu  
-for example: ssh avanti@cardinal.stanford.edu  
+
+Mac/Unix users: open up Terminal, then type in:  
+`ssh [yourSUNETid]@cardinal.stanford.edu` 
+for example: `ssh avanti@cardinal.stanford.edu`  
+You will be prompted for your SUNet password.
+Tip: you can also use `ssh [yourSUNETid]@cardinal.stanford.edu -o ServerAliveInterval=60`. The ServerAliveInterval piece will prevent a logout due to inactivity.
+
+Windows users: download putty (http://the.earth.li/~sgtatham/putty/latest/x86/putty-0.63-installer.exe), type in cardinal.stanford.edu as the machine you want to log into. You will be prompted for your SUNet password. Summon a TA if you get stuck.
+
 cardinal.stanford.edu is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
 
 **Unix commands**
@@ -28,6 +34,9 @@ nano [filename] : open a basic text editor
 cp [originalFileName] [newFileName] : copy files. -r and -v "flags".
 
 Ctlr+R - reverse history search
+
+##Day 1
+
 
 ###More resources:  
 Another resource geared towards bioinformatics: http://manuals.bioinformatics.ucr.edu/home/linux‐basics
