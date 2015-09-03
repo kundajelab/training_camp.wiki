@@ -75,3 +75,15 @@ In general, it is best to use absolute paths in shell scripts submitted through 
 Say you cannot put all the commands you have to execute in a shell script that will run on its own - in other words, you want to run the job interactively. You can use `qlogin [resource options]` to get an interactive shell (eg: `qlogin -l h_vmem=4G -pe shm 4`). Note that on scg3, you will be charged for all the time you spend logged into a qlogin shell regardless of whether you are actually running computationally intensive things on it, so be warned. 
 
 If you want a job to keep running on a qlogin shell even after you close your computer, you can use what is called a screen session. Create a new screen with `screen -S [screenName]`. Launch your commands as desired. Leave the screen temporarily using `Ctrl+a d` (called "detaching"). Obtain a list of running screens with `screen -list`. Resume a screen with `screen -r screenName`. Close a screen forever with `exit`. (Disclaimer: I (avanti) have never actually used screen with qlogin - I have used screen and qlogin independently but never together. No promises that this works as advertised).
+
+###SCG3 tips
+
+You will probably end up using scg3 at some point. Here are things to keep in mind when you do.
+
+*Temporary files*  
+On SCG3, the local nodes often do not have a large amount of temporary space. So you should make sure your code is using a temporary directory with sufficient disk space. SCG3 has 100TB of scratch space at `/srv/gsfs0/scratch` that you can use for temporary files.  
+You can usually set the TMP environment variable in your `~/.bashrc` or in your job submission script. (The `~/.bashrc` file is a file with shell commands that are executed on login. Sometimes depending on the operating system of the server, the relevant file may be `~/.profile` or `~/.bash_profile` or something like that. If you find that the settings in your `~/.bashrc` are not automatically applied on login, you can do `source ~/.bashrc` to apply them).  
+Create a directory for yourself in scratch using:
+`mkdir /srv/gsfs0/scratch/<yourusername>`
+Set $TMP to point to this directory using:
+`export TMP=/srv/gsfs0/scratch/<yourusername>`
