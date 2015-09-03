@@ -5,14 +5,19 @@ We'll start by going through some basic unix commands. Here is a basic tutorial 
 
 Highly simplified overview of unix command formats: nameOfProgram [-options -and -flags] [input1 input2 ... etc].
 
+**Logging into the cluster**
+
 First, you should log into a unix machine so you all have a unix shell to work with.  
 Type in:  
 ssh [yourSUNETid]@cardinal.stanford.edu  
 for example: ssh avanti@cardinal.stanford.edu  
 cardinal.stanford.edu is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
 
+**Unix commands**
+
 pwd : present working directory  
 mkdir [directoryName] : make directory  
+(If you want to create all directories in the path of [directoryName], e.g. desiredDirectory/subdirectoryWithinDesiredDirectory, use mkdir -p [desiredDirectory/subdirectoryWithinDesiredDirectory])
 ls [directory] : list the contents of a directory  
 cd [targetDirectory] : change directories  
 cd - : change to your last directory  
