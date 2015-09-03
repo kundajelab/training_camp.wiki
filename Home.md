@@ -1,0 +1,28 @@
+#Welcome to the genetics training camp 2015 wiki!
+
+##Day 0
+We'll start by going through some basic unix commands. Here is a basic tutorial that you can use for a reference (http://www.ee.surrey.ac.uk/Teaching/Unix/). For now, we will cover the following unix commands:
+
+Highly simplified overview of unix command formats: nameOfProgram [-options -and -flags] [input1 input2 ... etc].
+
+First, you should log into wotan.stanford.edu so you all have a unix shell to work with.
+ssh [yourSUNETid]@cardinal.stanford.edu - cardinal is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
+
+pwd : present working directory
+mkdir [directoryName] : make directory
+ls [directory] : list the contents of a directory
+cd [targetDirectory] : change directories
+cd - : change to your last directory
+pushd [targetDirectory] : change directory, and use popd later to return to directory you were previously on
+touch [filename] : create a file
+nano [filename] : open a basic text editor
+cp [originalFileName] [newFileName] : copy files. -r and -v "flags".
+
+Ctlr+R - reverse history search
+
+More resources:
+Another resource geared towards bioinformatics: http://manuals.bioinformatics.ucr.edu/home/linux‐basics
+Reference for commonly useful commands: https://sites.google.com/site/anshulkundaje/inotes/programming/shell-scripts
+Learning shell programming: http://www.learnshell.org/
+Debugging shell scripts: http://www.shellcheck.net/
+
