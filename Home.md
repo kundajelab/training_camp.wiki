@@ -101,7 +101,7 @@ Once again, make it executable using `chmod a+x myFirstShellScriptWithArguments.
 
 This was just an example, but hopefully you can see the potential power of using scripts like these to launch complicated bioinformatics processing jobs.
 
-Once you have a shell script that contains the commands, you can submit it to the SGE using the `qsub` command. The general format looks something like this: `qsub [-flags -flags -flags] path/To/Shell/Script.sh. The various flags specify options about how the job submission will work. Here is a list of some relevant flags:  
+Once you have a shell script that contains the commands, you can submit it to the SGE using the `qsub` command. The general format looks something like this: `qsub [-flags -flags -flags] path/To/Shell/Script.sh`. The various flags specify options about how the job submission will work. Here is a list of some relevant flags:  
 `-V` : pass all environment variables to the job (environment variables are like settings specific to your login session; you often want to pass these settings to the job so that the commands will behave the same way they do when you type them into your login session).  
 `-cwd` : Execute the job in the current working directory (you also usually want this option set)  
 `-wd [dir]`  : Set working directory for this job (don't use this if you've specified `-cwd`)  
@@ -118,7 +118,8 @@ Once you have a shell script that contains the commands, you can submit it to th
 `-b y` : allow direct command or binary file instead of a text script  
 
 An template qsub command might look something like this:  
-`qsub -V -w e  -q training-camp -A training-camp -N [job_name] -l h_vmem=[memory] -l h_rt=[time] -pe shm [n_processors] -o [outputlogfile] -e [errorlogfile] [pathtoScript] [arg1] [arg2]`
+
+    qsub -V -w e  -q training-camp -A training-camp -N [job_name] -l h_vmem=[memory] -l h_rt=[time] -pe shm [n_processors] -o [outputlogfile] -e [errorlogfile] [pathtoScript] [arg1] [arg2]
 
 You can also set some commonly used flags in the shell script itself. Here is a template shell script:
 
