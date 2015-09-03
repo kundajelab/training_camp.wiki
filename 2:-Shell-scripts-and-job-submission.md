@@ -72,3 +72,4 @@ In general, it is best to use absolute paths in shell scripts submitted through 
 
 ###Interactive jobs
 
+Say you cannot put all the commands you have to execute in a shell script that will run on its own - in other words, you want to run the job interactively. You can use qlong [resource options] to get an interactive shell (eg: `qlogin -l h_vmem=4G -pe shm 4`). Note that on scg3, you will be charged for all the time you spend logged into a qlogin shell regardless of whether you are actually running computationally intensive things on it, so be warned. 
