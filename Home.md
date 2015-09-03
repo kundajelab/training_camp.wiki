@@ -134,3 +134,5 @@ You can also set some commonly used flags in the shell script itself. Here is a 
 	#$ -e /path/to/jobname.stderr
 	#$ -w e
 	[your job commands go here]
+
+In general, it is best to use absolute paths in shell scripts submitted through qsub. You never know when relative paths will get you in trouble, even when using `-cwd`.
