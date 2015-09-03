@@ -5,7 +5,7 @@ We'll start by going through some basic unix commands. Here is a basic tutorial 
 
 Highly simplified overview of unix command formats: nameOfProgram [-options -and -flags] [input1 input2 ... etc].
 
-First, you should log into wotan.stanford.edu so you all have a unix shell to work with.
+First, you should log into a unix machine so you all have a unix shell to work with.
 ssh [yourSUNETid]@cardinal.stanford.edu - cardinal is one of stanford's general-purpose machines and you should all have an account. Fun fact: the WWW folder controls what people see when they hit web.stanford.edu/~yourSUNetID
 
 pwd : present working directory  
