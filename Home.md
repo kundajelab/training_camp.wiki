@@ -17,11 +17,11 @@ cardinal.stanford.edu is one of stanford's general-purpose machines and you shou
 
 `pwd` : present working directory  
 `mkdir [directoryName]` : make directory  
-`mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, 'mkdir -p dir/subdir/subsubdir' will create the directories dir, dir/subdir and dir/subdir/subsubdir
-
-ls [directory] : list the contents of a directory  
-cd [targetDirectory] : change directories  
-cd - : change to your last directory  
+`mkdir -p [directoryNameWithSubdirectories]`: make all directories found in the path specified in [directoryNameWithSubdirectories]. For instance, `mkdir -p dir/subdir/subsubdir` will create the directories dir, dir/subdir and dir/subdir/subsubdir      
+`ls [directory]` : list the contents of a directory   
+`dir [directory]`: list the contents of a directory with additional information      
+`cd [targetDirectory]` : change directory to [targetDirectory]          
+`cd -` : change to your last directory        
 pushd [targetDirectory] : change directory, and use popd later to return to directory you were previously on  
 touch [filename] : create a file  
 nano [filename] : open a basic text editor  
