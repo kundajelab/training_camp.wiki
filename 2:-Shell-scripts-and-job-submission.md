@@ -104,3 +104,7 @@ There are a number of job scheduling queues, each configured with different reso
 You can force a job to run on a particular node by:  
 Specifying both a queue name and a node name: `qsub -q standard@scg1-2-10 myscript`  
 Specifying a node name via the `-l hostname=` option: `qsub -l hostname=scg1-2-10 myscript`
+
+**Making sure your job completed**    
+
+Jobs can fail for many reasons. When they fail due to errors, it is easy to catch that by looking at the .err file. However, sometimes jobs just stop running due to memory issues, etc. For this reason it is SUPER SUPER IMPORTANT to end your scripts with a printout that says "Done" (or anything you want for that matter). Then, if you see that printout in your .out file you know the job successfully completed. If you do not see it, then you know that there was a problem with the job, even if there is no explicit error message. Such a "Done" print statement is present in the `${SRC_DIR}/map_reads.sh` code and should serve as an important example for ANY script you write.
