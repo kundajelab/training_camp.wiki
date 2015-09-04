@@ -84,7 +84,7 @@ You will probably end up using scg3 at some point. Here are things to keep in mi
 
 On SCG3, the local nodes often do not have a large amount of temporary space. So you should make sure your code is using a temporary directory with sufficient disk space. SCG3 has 100TB of scratch space at `/srv/gsfs0/scratch` that you can use for temporary files.  
 
-You can usually set the TMP environment variable in your `~/.bashrc` or in your job submission script. (The `~/.bashrc` file is a file with shell commands that are executed on login. Sometimes depending on the operating system of the server, the relevant file may be `~/.profile` or `~/.bash_profile` or something like that. If you find that the settings in your `~/.bashrc` are not automatically applied on login, you can do `source ~/.bashrc` to apply them).  
+You can usually set the TMP environment variable in your `~/.bashrc` or in your job submission script. (The `~/.bashrc` file is a file with shell commands that are executed on login. Technically, it's `~/.bash_profile` that is executed on login, but your `~/.bash_profile` file should call `source ~/.bashrc` which runs ~/.bashrc). The difference between `~/.bash_profile` and `~/.bashrc` is explained here http://www.joshstaiger.org/archives/2005/07/bash_profile_vs.html
 
 Create a directory for yourself in scratch using:  
 `mkdir /srv/gsfs0/scratch/<yourusername>`  
