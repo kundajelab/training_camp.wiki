@@ -96,6 +96,10 @@ Ctlr+R - reverse history search
 
 Environment variables are like settings that pertain to your particular login session. A lot of environment variables will be set for you because your shell will automatically run a file like `~/.bashrc` whenever you log in (remember `~` is a shortcut for your home directory). Several bioinformatics software packages will require you to set certain environment variables when you install them. To see the value of an environment variable, use `echo $VARIABLE_NAME`. For example, `echo $PATH` will show you the value of the `PATH` environment variable (`PATH` tells the shell where to look when searching for the software corresponding to a particular command). Environment variables will come up more in subsequent parts of this tutorial.
 
+**Text editors**   
+
+In this training camp, you will be writing your own code while at the command line. This is possible with text editors - one example is nano described above. Other popular ones include emacs and vim.
+
 ###More resources:  
 I highly recommend going through the basic tutorial linked to at the top. It's what I (avanti) used to get started. http://www.ee.surrey.ac.uk/Teaching/Unix/  
 Another resource geared towards bioinformatics: http://manuals.bioinformatics.ucr.edu/home/linux‐basics
