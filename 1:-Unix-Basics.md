@@ -98,7 +98,7 @@ Environment variables are like settings that pertain to your particular login se
 
 **Text editors**   
 
-In this training camp, you will be writing your own code while at the command line. This is possible with text editors - one example is nano described above. Other popular ones include emacs and vim.
+In this training camp, you will be writing your own code while at the command line. This is possible with text editors (I think of them as Microsoft Word for working in Unix)  - one example is nano described above. Other popular ones include emacs and vim.
 
 ###More resources:  
 I highly recommend going through the basic tutorial linked to at the top. It's what I (avanti) used to get started. http://www.ee.surrey.ac.uk/Teaching/Unix/  
